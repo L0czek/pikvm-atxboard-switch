@@ -1,0 +1,3 @@
+[submodule "kvmd"]
+	path = kvmd
+	url = https://github.com/L0czek/kvmd
