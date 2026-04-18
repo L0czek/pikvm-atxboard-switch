@@ -1,0 +1,12 @@
+ATX1EN = 26
+ATX2EN = 27
+KVM_SWITCH = 28
+TOKEN_FILE = '/server/tokens'
+LCD_PINS = (12, 13, 11, 10, 9 , 8)
+LCD_OEN = 7
+LCD_COLS = 16
+LCD_ROWS = 2
+
+BIND_IP = '0.0.0.0'
+BIND_PORT = 80
+DEBUG = True
