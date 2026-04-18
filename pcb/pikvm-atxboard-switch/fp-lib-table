@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "w5500-evb-pico")(type "KiCad")(uri "${KIPRJMOD}/thirdparty/w5500-evb-pico.pretty")(options "")(descr ""))
+)
